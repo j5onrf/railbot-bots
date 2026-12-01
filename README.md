@@ -1,29 +1,26 @@
 # railbot-bots
 
-Omarchy-style vector bot & model-logo packs for [RailBot](https://github.com/j5onrf/railbot).
+Vector bots and AI model logos for [RailBot](https://github.com/j5onrf/railbot).
 
-## Default Pack (`botpack.json`)
+## Easy 1-URL Install
+Click the topbar bot/chevron icon in RailBot and paste any pack or single-bot URL:
+- **Default Robots (`botpack.json`):** `https://github.com/j5onrf/railbot-bots`
+- **Model Logos (`packs/models.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json`
+- **Single Bot / Logo:** `https://github.com/j5onrf/railbot-bots/blob/main/bots/qwen.json` *(adds & assigns straight to the active project)*
+
+Adding a new URL **merges** into your bot library so you can mix robots and model logos across projects.
+
+## RailBot Classics (`botpack.json`)
 ![RailBot Classics](preview.svg)
-```text
-https://github.com/j5onrf/railbot-bots
-```
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg)
-```text
-https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json
-```
 
-## Schema (for AI-generated packs)
-```json
-{
-  "name": "My Pack",
-  "viewBox": "0 0 16 16",
-  "bots": [
-    { "id": "bot-1", "name": "Bot 1", "shell": "M...", "eyes": "M...", "crest": "" }
-  ]
-}
+## Adding Your Own SVGs
+Drop any monochrome `.svg` (e.g. `inkling2.svg`) into `svgs/` and run:
+```bash
+python3 build.py
 ```
-- `shell`: required SVG path `d` string (`[0-9a-zA-Z.,+-\s]`).
-- `eyes`: optional (`""` for eye-less logos). Punches out the mask & powers blink/glow.
-- `crest`: optional (`""`). Pulses on hover.
+This automatically generates `bots/<name>.json`, updates `packs/models.json`, and refreshes the SVG previews.
+
+*Model brand logos in `packs/models.json` are sourced from [@lobehub/icons-static-svg](https://github.com/lobehub/lobe-icons) (MIT); trademarks belong to their respective owners.*
