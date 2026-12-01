@@ -129,7 +129,16 @@ def make_preview_svg(title, bots, out_path, cols=6):
 
 fetch_lobe_svgs()
 names = dict(LOBE_SLUGS)
-model_bots = []
+CHAT_MODEL_BOT = {
+    "id": "chat-bubble",
+    "name": "Chat",
+    "viewBox": "0 0 24 24",
+    "shell": "M5 4h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H9.2L4.5 21.5V18H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z",
+    "eyes": "M6.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM10.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM14.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z",
+    "crest": ""
+}
+model_bots = [CHAT_MODEL_BOT]
+(BOTS_DIR / "chat-bubble.json").write_text(json.dumps(CHAT_MODEL_BOT, indent=2) + "\n", encoding="utf-8")
 for svg_file in sorted(SVGS_DIR.glob("*.svg")):
     slug = re.sub(r"[^a-zA-Z0-9_-]+", "-", svg_file.stem).strip("-")
     if not slug: continue

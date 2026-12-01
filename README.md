@@ -18,7 +18,7 @@ Adding a new URL **merges** into your bot library so you can mix robots, pixel b
 ![Pixel Bots](packs/pixel-preview.svg?v=2)
 
 ## Model Logos (`packs/models.json`)
-![Model Logos](packs/models-preview.svg?v=2)
+![Model Logos](packs/models-preview.svg?v=3)
 
 ## Adding Your Own SVGs
 Drop any monochrome `.svg` (e.g. `inkling2.svg`) into `svgs/` and run:
