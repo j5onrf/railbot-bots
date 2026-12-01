@@ -12,13 +12,13 @@ Click the topbar bot/chevron icon in RailBot and paste any pack or single-bot UR
 Adding a new URL **merges** into your bot library so you can mix robots, pixel bots, and model logos across projects.
 
 ## RailBot Classics (`botpack.json`)
-![RailBot Classics](preview.svg)
+![RailBot Classics](preview.svg?v=2)
 
 ## Pixel Bots (`packs/pixel.json`)
-![Pixel Bots](packs/pixel-preview.svg)
+![Pixel Bots](packs/pixel-preview.svg?v=2)
 
 ## Model Logos (`packs/models.json`)
-![Model Logos](packs/models-preview.svg)
+![Model Logos](packs/models-preview.svg?v=2)
 
 ## Adding Your Own SVGs
 Drop any monochrome `.svg` (e.g. `inkling2.svg`) into `svgs/` and run:
