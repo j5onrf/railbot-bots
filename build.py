@@ -107,13 +107,13 @@ def make_preview_svg(title, bots, out_path, cols=6):
         x = pad + c * cell_w + cell_w / 2
         y = 42 + pad + r * cell_h
         vb = b.get("viewBox", "0 0 24 24")
-        _, _, vw, vh = [int(z) for z in vb.split()]
+        vx, vy, vw, vh = [int(z) for z in vb.split()]
         col = "#87a9ff" if i == 0 else "#a4b1cd"
         eyes = b.get("eyes", "")
         crest = b.get("crest", "")
         mid = f"m{i}"
         if eyes:
-            defs.append(f'<mask id="{mid}"><rect width="{vw}" height="{vh}" fill="white"/><path d="{eyes}" fill="black"/></mask>')
+            defs.append(f'<mask id="{mid}"><rect x="{vx}" y="{vy}" width="{vw}" height="{vh}" fill="white"/><path d="{eyes}" fill="black"/></mask>')
         ma = f' mask="url(#{mid})"' if eyes else ""
         items.append(f'<rect x="{pad + c*cell_w + 5}" y="{y - 8}" width="{cell_w - 10}" height="{cell_h - 10}" rx="10" fill="#1f1f1f" stroke="#262626"/>')
         items.append(f'<svg x="{x - 18}" y="{y + 6}" width="36" height="36" viewBox="{vb}" fill="{col}">')
