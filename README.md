@@ -2,10 +2,17 @@
 
 Omarchy-style vector bot & model-logo packs for [RailBot](https://github.com/j5onrf/railbot).
 
-## Install in RailBot
-Click the topbar bot/chevron icon in RailBot and paste either:
-- `https://github.com/j5onrf/railbot-bots` (installs root `botpack.json`)
-- `https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json`
+## Default Pack (`botpack.json`)
+![RailBot Classics](preview.svg)
+```text
+https://github.com/j5onrf/railbot-bots
+```
+
+## Model Logos (`packs/models.json`)
+![Model Logos](packs/models-preview.svg)
+```text
+https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json
+```
 
 ## Schema (for AI-generated packs)
 ```json
