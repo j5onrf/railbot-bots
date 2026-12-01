@@ -1,17 +1,21 @@
 # railbot-bots
 
-Vector bots and AI model logos for [RailBot](https://github.com/j5onrf/railbot).
+Vector bots, pixel bots, and AI model logos for [RailBot](https://github.com/j5onrf/railbot).
 
 ## Easy 1-URL Install
 Click the topbar bot/chevron icon in RailBot and paste any pack or single-bot URL:
 - **Default Robots (`botpack.json`):** `https://github.com/j5onrf/railbot-bots`
+- **Pixel Bots (`packs/pixel.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/pixel.json`
 - **Model Logos (`packs/models.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json`
 - **Single Bot / Logo:** `https://github.com/j5onrf/railbot-bots/blob/main/bots/qwen.json` *(adds & assigns straight to the active project)*
 
-Adding a new URL **merges** into your bot library so you can mix robots and model logos across projects.
+Adding a new URL **merges** into your bot library so you can mix robots, pixel bots, and model logos across projects.
 
 ## RailBot Classics (`botpack.json`)
 ![RailBot Classics](preview.svg)
+
+## Pixel Bots (`packs/pixel.json`)
+![Pixel Bots](packs/pixel-preview.svg)
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg)
