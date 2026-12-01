@@ -17,7 +17,7 @@ LOBE_SLUGS = [
     ("cohere", "Cohere"), ("perplexity", "Perplexity"), ("huggingface", "HuggingFace"),
     ("minimax", "MiniMax"), ("internlm", "InternLM"), ("openrouter", "OpenRouter"),
     ("anthropic", "Anthropic"), ("xai", "xAI"), ("yi", "Yi"), ("moonshot", "Moonshot"),
-    ("baichuan", "Baichuan"), ("stepfun", "StepFun"),
+    ("baichuan", "Baichuan"), ("stepfun", "StepFun"), ("ling", "Ling"), ("antgroup", "InclusionAI"), ("liquid", "Liquid"),
 ]
 
 def fetch_lobe_svgs():
