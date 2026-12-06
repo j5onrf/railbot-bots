@@ -137,8 +137,17 @@ CHAT_MODEL_BOT = {
     "eyes": "M6.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM10.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM14.6 11a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z",
     "crest": ""
 }
-model_bots = [CHAT_MODEL_BOT]
+CHAT_ROUND_BOT = {
+    "id": "chat-round",
+    "name": "Chat Round",
+    "viewBox": "0 0 24 24",
+    "shell": "M12 3a9 9 0 0 1 9 9c0 4.2-2.9 7.7-6.8 8.7L12 23.5v-2.6A9 9 0 1 1 12 3Z",
+    "eyes": "M8.2 11.5a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0ZM13 11.5a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z",
+    "crest": ""
+}
+model_bots = [CHAT_MODEL_BOT, CHAT_ROUND_BOT]
 (BOTS_DIR / "chat-bubble.json").write_text(json.dumps(CHAT_MODEL_BOT, indent=2) + "\n", encoding="utf-8")
+(BOTS_DIR / "chat-round.json").write_text(json.dumps(CHAT_ROUND_BOT, indent=2) + "\n", encoding="utf-8")
 for svg_file in sorted(SVGS_DIR.glob("*.svg")):
     slug = re.sub(r"[^a-zA-Z0-9_-]+", "-", svg_file.stem).strip("-")
     if not slug: continue
@@ -157,4 +166,6 @@ models_pack = {"name": "Model Logos", "viewBox": "0 0 24 24", "bots": model_bots
 classics = json.loads((ROOT / "botpack.json").read_text(encoding="utf-8"))
 make_preview_svg(classics["name"], classics["bots"], ROOT / "preview.svg", cols=5)
 make_preview_svg(models_pack["name"], models_pack["bots"], PACKS_DIR / "models-preview.svg", cols=6)
+pixel_pack = json.loads((PACKS_DIR / "pixel.json").read_text(encoding="utf-8"))
+make_preview_svg(pixel_pack["name"], pixel_pack["bots"], PACKS_DIR / "pixel-preview.svg", cols=6)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
