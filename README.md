@@ -7,6 +7,7 @@ Click the topbar bot/chevron icon in RailBot and paste any pack or single-bot UR
 - **Default Robots (`botpack.json`):** `https://github.com/j5onrf/railbot-bots`
 - **Pixel Bots (`packs/pixel.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/pixel.json`
 - **Model Logos (`packs/models.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/models.json`
+- **Swarm Icons (`packs/swarm.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/swarm.json`
 - **Single Bot / Logo:** `https://github.com/j5onrf/railbot-bots/blob/main/bots/qwen.json` *(adds & assigns straight to the active project)*
 
 Adding a new URL **merges** into your bot library so you can mix robots, pixel bots, and model logos across projects.
@@ -16,6 +17,9 @@ Adding a new URL **merges** into your bot library so you can mix robots, pixel b
 
 ## Pixel Bots (`packs/pixel.json`)
 ![Pixel Bots](packs/pixel-preview.svg?v=2)
+
+## Swarm Icons (`packs/swarm.json`)
+![Swarm Icons](packs/swarm-preview.svg?v=1)
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg?v=4)

@@ -168,4 +168,6 @@ make_preview_svg(classics["name"], classics["bots"], ROOT / "preview.svg", cols=
 make_preview_svg(models_pack["name"], models_pack["bots"], PACKS_DIR / "models-preview.svg", cols=6)
 pixel_pack = json.loads((PACKS_DIR / "pixel.json").read_text(encoding="utf-8"))
 make_preview_svg(pixel_pack["name"], pixel_pack["bots"], PACKS_DIR / "pixel-preview.svg", cols=6)
+swarm_pack = json.loads((PACKS_DIR / "swarm.json").read_text(encoding="utf-8"))
+make_preview_svg(swarm_pack["name"], swarm_pack["bots"], PACKS_DIR / "swarm-preview.svg", cols=6)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
