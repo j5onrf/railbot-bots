@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Convert monochrome SVGs in svgs/ into RailBot packs, individual bots/*.json, and SVG previews."""
-import json, pathlib, re, urllib.request, xml.etree.ElementTree as ET
+import html, json, pathlib, re, urllib.request, xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SVGS_DIR = ROOT / "svgs"
@@ -100,7 +100,7 @@ def make_preview_svg(title, bots, out_path, cols=6):
     ]
     items = [
         f'<rect width="{W}" height="{H}" rx="14" fill="#191919" stroke="#262626"/>',
-        f'<text x="{pad}" y="28" fill="#d4d4d4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">{title} ({len(bots)})</text>'
+        f'<text x="{pad}" y="28" fill="#d4d4d4" font-family="system-ui,sans-serif" font-size="13" font-weight="600">{html.escape(title)} ({len(bots)})</text>'
     ]
     for i, b in enumerate(bots):
         c, r = i % cols, i // cols
