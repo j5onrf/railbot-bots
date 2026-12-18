@@ -170,4 +170,7 @@ pixel_pack = json.loads((PACKS_DIR / "pixel.json").read_text(encoding="utf-8"))
 make_preview_svg(pixel_pack["name"], pixel_pack["bots"], PACKS_DIR / "pixel-preview.svg", cols=6)
 swarm_pack = json.loads((PACKS_DIR / "swarm.json").read_text(encoding="utf-8"))
 make_preview_svg(swarm_pack["name"], swarm_pack["bots"], PACKS_DIR / "swarm-preview.svg", cols=5)
+if (PACKS_DIR / "misc.json").is_file():
+    misc_pack = json.loads((PACKS_DIR / "misc.json").read_text(encoding="utf-8"))
+    make_preview_svg(misc_pack["name"], misc_pack["bots"], PACKS_DIR / "misc-preview.svg", cols=5)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")

@@ -1,0 +1,8 @@
+{
+  "id": "terminal",
+  "name": "Terminal",
+  "viewBox": "0 0 24 24",
+  "shell": "M4 4 H20 A2 2 0 0 1 22 6 V18 A2 2 0 0 1 20 20 H4 A2 2 0 0 1 2 18 V6 A2 2 0 0 1 4 4 Z M4 6 V18 H20 V6 H4 Z M6.5 8.5 L11 12 L6.5 15.5 L7.9 16.9 L13.6 12 L7.9 7.1 Z M13 15 H18 V16.8 H13 Z",
+  "eyes": "",
+  "crest": ""
+}
