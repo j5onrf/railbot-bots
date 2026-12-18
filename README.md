@@ -23,7 +23,7 @@ Adding a new URL **merges** into your bot library so you can mix robots, pixel b
 ![Swarm Icons](packs/swarm-preview.svg?v=1)
 
 ## Misc & System (`packs/misc.json`)
-![Misc & System](packs/misc-preview.svg?v=1)
+![Misc & System](packs/misc-preview.svg?v=2)
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg?v=4)
