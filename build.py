@@ -173,4 +173,14 @@ make_preview_svg(swarm_pack["name"], swarm_pack["bots"], PACKS_DIR / "swarm-prev
 if (PACKS_DIR / "misc.json").is_file():
     misc_pack = json.loads((PACKS_DIR / "misc.json").read_text(encoding="utf-8"))
     make_preview_svg(misc_pack["name"], misc_pack["bots"], PACKS_DIR / "misc-preview.svg", cols=5)
+if (PACKS_DIR / "grimdark.json").is_file():
+    grim_pack = json.loads((PACKS_DIR / "grimdark.json").read_text(encoding="utf-8"))
+    for b in grim_pack["bots"]:
+        (BOTS_DIR / f"{b['id']}.json").write_text(json.dumps(b, indent=2) + "\n", encoding="utf-8")
+    make_preview_svg(grim_pack["name"], grim_pack["bots"], PACKS_DIR / "grimdark-preview.svg", cols=4)
+if (PACKS_DIR / "paladin.json").is_file():
+    pal_pack = json.loads((PACKS_DIR / "paladin.json").read_text(encoding="utf-8"))
+    for b in pal_pack["bots"]:
+        (BOTS_DIR / f"{b['id']}.json").write_text(json.dumps(b, indent=2) + "\n", encoding="utf-8")
+    make_preview_svg(pal_pack["name"], pal_pack["bots"], PACKS_DIR / "paladin-preview.svg", cols=4)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
