@@ -1,0 +1,8 @@
+{
+  "id": "pi",
+  "name": "Pi",
+  "viewBox": "0 0 24 24",
+  "shell": "M4 4H16V12H12V8H4ZM4 8H8V12H12V16H8V20H4ZM16 12H20V20H16Z",
+  "eyes": "",
+  "crest": ""
+}

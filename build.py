@@ -183,4 +183,9 @@ if (PACKS_DIR / "paladin.json").is_file():
     for b in pal_pack["bots"]:
         (BOTS_DIR / f"{b['id']}.json").write_text(json.dumps(b, indent=2) + "\n", encoding="utf-8")
     make_preview_svg(pal_pack["name"], pal_pack["bots"], PACKS_DIR / "paladin-preview.svg", cols=4)
+if (PACKS_DIR / "agents.json").is_file():
+    agents_pack = json.loads((PACKS_DIR / "agents.json").read_text(encoding="utf-8"))
+    for b in agents_pack["bots"]:
+        (BOTS_DIR / f"{b['id']}.json").write_text(json.dumps(b, indent=2) + "\n", encoding="utf-8")
+    make_preview_svg(agents_pack["name"], agents_pack["bots"], PACKS_DIR / "agents-preview.svg", cols=4)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
