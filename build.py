@@ -190,5 +190,5 @@ if (PACKS_DIR / "agents.json").is_file():
     make_preview_svg(agents_pack["name"], agents_pack["bots"], PACKS_DIR / "agents-preview.svg", cols=4)
 if (PACKS_DIR / "starter.json").is_file():
     starter_pack = json.loads((PACKS_DIR / "starter.json").read_text(encoding="utf-8"))
-    make_preview_svg(starter_pack["name"], starter_pack["bots"], PACKS_DIR / "starter-preview.svg", cols=7)
+    make_preview_svg(starter_pack["name"], starter_pack["bots"], PACKS_DIR / "starter-preview.svg", cols=5)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
