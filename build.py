@@ -191,4 +191,9 @@ if (PACKS_DIR / "agents.json").is_file():
 if (PACKS_DIR / "starter.json").is_file():
     starter_pack = json.loads((PACKS_DIR / "starter.json").read_text(encoding="utf-8"))
     make_preview_svg(starter_pack["name"], starter_pack["bots"], PACKS_DIR / "starter-preview.svg", cols=5)
+if (PACKS_DIR / "openbot.json").is_file():
+    openbot_pack = json.loads((PACKS_DIR / "openbot.json").read_text(encoding="utf-8"))
+    for b in openbot_pack["bots"]:
+        (BOTS_DIR / f"{b['id']}.json").write_text(json.dumps(b, indent=2) + "\n", encoding="utf-8")
+    make_preview_svg(openbot_pack["name"], openbot_pack["bots"], PACKS_DIR / "openbot-preview.svg", cols=5)
 print(f"Built {len(model_bots)} model logos + individual bots/*.json + previews.")
