@@ -126,6 +126,55 @@
       ]
     },
     {
+      "id": "railbot-paper",
+      "name": "RailBot",
+      "viewBox": "0 0 100 100",
+      "layers": [
+        {
+          "z": 0,
+          "shapes": [
+            {
+              "d": "M12 16 L88 16 L82 75 L50 88 L18 75 Z",
+              "fill": "mid"
+            },
+            {
+              "d": "M50 16 L88 16 L82 75 L50 88 Z",
+              "fill": "lo"
+            },
+            {
+              "d": "M12 16 L88 16",
+              "fill": "none",
+              "stroke": "glow",
+              "sw": 1.1,
+              "strokeOpacity": 0.35
+            }
+          ]
+        },
+        {
+          "z": 5,
+          "shapes": [
+            {
+              "d": "M22 33 L78 33 L75 59 L50 67 L25 59 Z",
+              "fill": "eye"
+            },
+            {
+              "d": "M22 33 L78 33 L77 39 L23 39 Z",
+              "fill": "ink",
+              "opacity": 0.48
+            },
+            {
+              "d": "M34 42 L44 42 L42.5 53.5 L32.5 53.5 Z",
+              "fill": "hi"
+            },
+            {
+              "d": "M56 42 L66 42 L67.5 53.5 L57.5 53.5 Z",
+              "fill": "hi"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "scout-owl",
       "name": "Scout Owl",
       "viewBox": "0 0 100 100",
