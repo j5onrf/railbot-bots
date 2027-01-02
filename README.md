@@ -14,6 +14,7 @@ Click the topbar bot/chevron icon in RailBot and paste any pack or single-bot UR
 - **Paladin Pack (`packs/paladin.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/paladin.json`
 - **Agent Harnesses (`packs/agents.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/agents.json`
 - **OpenBot Avatars (`packs/openbot.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/openbot.json`
+- **Papercraft Bots (`packs/paper.json`):** `https://github.com/j5onrf/railbot-bots/blob/main/packs/paper.json`
 - **Single Bot / Logo:** `https://github.com/j5onrf/railbot-bots/blob/main/bots/qwen.json` *(adds & assigns straight to the active project)*
 
 Adding a new URL **merges** into your bot library so you can mix robots, pixel bots, and model logos across projects.
@@ -44,6 +45,9 @@ Adding a new URL **merges** into your bot library so you can mix robots, pixel b
 
 ## OpenBot Avatars (`packs/openbot.json`)
 ![OpenBot Avatars](packs/openbot-preview.svg?v=1)
+
+## Papercraft Bots (`packs/paper.json`)
+![Papercraft Bots](packs/paper-preview.svg?v=1)
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg?v=4)
