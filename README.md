@@ -47,7 +47,7 @@ Adding a new URL **merges** into your bot library so you can mix robots, pixel b
 ![OpenBot Avatars](packs/openbot-preview.svg?v=1)
 
 ## Papercraft Bots (`packs/paper.json`)
-![Papercraft Bots](packs/paper-preview.svg?v=2)
+![Papercraft Bots](packs/paper-preview.svg?v=3)
 
 ## Model Logos (`packs/models.json`)
 ![Model Logos](packs/models-preview.svg?v=4)
